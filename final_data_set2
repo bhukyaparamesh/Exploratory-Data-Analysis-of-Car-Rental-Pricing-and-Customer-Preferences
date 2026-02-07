@@ -1,0 +1,1200 @@
+,Car,Brand,Price_per_day,Seater,Fuel_Type,Transmission,Price_per_seat,Location,Rental_Category,Car_ID
+0,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,1
+1,maruthi ignis,maruthi ,1680,5,CNG, Manual,336.0,hyderabad,Budget,2
+2,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,3
+3,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,4
+4,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,5
+5,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,6
+6,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,7
+7,grand nios 2024,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,8
+8,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,9
+9,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,10
+10,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,11
+11,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,12
+12,hyundai aura,hyundai ,2496,5,CNG, Manual,499.2,hyderabad,Mid-Range,13
+13,volkswagen polo,volkswagen ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,14
+14,hyundai venue diesel,hyundai ,2784,5,Diesel, Manual,556.8,vijayawada,Mid-Range,15
+15,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,16
+16,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,17
+17,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,18
+18,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,19
+19,mahindra scorpio diesel,mahindra ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,20
+20,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,21
+21,hector sunroof diesel,hector ,4224,5,Diesel, Manual,844.8,hyderabad,Premium,22
+22,seltos sunroof automatic 2024 diesel,seltos ,4992,5,Diesel, Automatic,998.4,vijayawada,Premium,23
+23,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,24
+24,maruthi ignis,maruthi ,1680,5,CNG, Manual,336.0,hyderabad,Budget,25
+25,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,26
+26,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,27
+27,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,28
+28,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,29
+29,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,30
+30,grand nios 2024,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,31
+31,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,32
+32,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,33
+33,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,34
+34,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,35
+35,hyundai aura,hyundai ,2496,5,CNG, Manual,499.2,hyderabad,Mid-Range,36
+36,volkswagen polo,volkswagen ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,37
+37,hyundai venue diesel,hyundai ,2784,5,Diesel, Manual,556.8,vijayawada,Mid-Range,38
+38,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,39
+39,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,40
+40,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,41
+41,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,42
+42,mahindra scorpio diesel,mahindra ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,43
+43,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,44
+44,hector sunroof diesel,hector ,4224,5,Diesel, Manual,844.8,hyderabad,Premium,45
+45,seltos sunroof automatic 2024 diesel,seltos ,4992,5,Diesel, Automatic,998.4,vijayawada,Premium,46
+46,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,47
+47,maruthi ignis,maruthi ,1680,5,CNG, Manual,336.0,hyderabad,Budget,48
+48,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,49
+49,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,50
+50,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,51
+51,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,52
+52,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,53
+53,grand nios 2024,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,54
+54,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,55
+55,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,56
+56,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,57
+57,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,58
+58,hyundai aura,hyundai ,2496,5,CNG, Manual,499.2,hyderabad,Mid-Range,59
+59,volkswagen polo,volkswagen ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,60
+60,hyundai venue diesel,hyundai ,2784,5,Diesel, Manual,556.8,vijayawada,Mid-Range,61
+61,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,62
+62,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,63
+63,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,64
+64,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,65
+65,mahindra scorpio diesel,mahindra ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,66
+66,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,67
+67,hector sunroof diesel,hector ,4224,5,Diesel, Manual,844.8,hyderabad,Premium,68
+68,seltos sunroof automatic 2024 diesel,seltos ,4992,5,Diesel, Automatic,998.4,vijayawada,Premium,69
+69,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,70
+70,maruthi ignis,maruthi ,1680,5,CNG, Manual,336.0,hyderabad,Budget,71
+71,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,72
+72,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,73
+73,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,74
+74,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,75
+75,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,76
+76,grand nios 2024,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,77
+77,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,78
+78,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,79
+79,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,80
+80,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,81
+81,hyundai aura,hyundai ,2496,5,CNG, Manual,499.2,hyderabad,Mid-Range,82
+82,volkswagen polo,volkswagen ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,83
+83,hyundai venue diesel,hyundai ,2784,5,Diesel, Manual,556.8,vijayawada,Mid-Range,84
+84,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,85
+85,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,86
+86,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,87
+87,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,88
+88,mahindra scorpio diesel,mahindra ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,89
+89,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,90
+90,hector sunroof diesel,hector ,4224,5,Diesel, Manual,844.8,hyderabad,Premium,91
+91,seltos sunroof automatic 2024 diesel,seltos ,4992,5,Diesel, Automatic,998.4,vijayawada,Premium,92
+92,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,93
+93,maruthi ignis,maruthi ,1680,5,CNG, Manual,336.0,hyderabad,Budget,94
+94,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,95
+95,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,96
+96,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,97
+97,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,98
+98,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,99
+99,grand nios 2024,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,100
+100,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,101
+101,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,102
+102,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,103
+103,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,104
+104,hyundai aura,hyundai ,2496,5,CNG, Manual,499.2,hyderabad,Mid-Range,105
+105,volkswagen polo,volkswagen ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,106
+106,hyundai venue diesel,hyundai ,2784,5,Diesel, Manual,556.8,vijayawada,Mid-Range,107
+107,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,108
+108,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,109
+109,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,110
+110,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,111
+111,mahindra scorpio diesel,mahindra ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,112
+112,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,113
+113,hector sunroof diesel,hector ,4224,5,Diesel, Manual,844.8,hyderabad,Premium,114
+114,seltos sunroof automatic 2024 diesel,seltos ,4992,5,Diesel, Automatic,998.4,vijayawada,Premium,115
+115,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,116
+116,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,117
+117,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,118
+118,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,119
+119,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,120
+120,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,121
+121,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,122
+122,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,123
+123,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,124
+124,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,125
+125,igins automatic,igins ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,126
+126,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,127
+127,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,128
+128,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,129
+129,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,130
+130,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,131
+131,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,132
+132,fronx automatic 2025,fronx ,2760,5,Petrol, Automatic,552.0,vizag,Mid-Range,133
+133,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,134
+134,mahindra xuv 3xo sunroof,mahindra ,3168,5,Diesel, Manual,633.6,hyderabad,Mid-Range,135
+135,ertiga cng 2024,ertiga ,3264,7,CNG, Manual,466.2857142857143,warangal,Mid-Range,136
+136,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,137
+137,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,138
+138,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,139
+139,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,140
+140,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,141
+141,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,142
+142,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,143
+143,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,144
+144,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,145
+145,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,146
+146,igins automatic,igins ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,147
+147,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,148
+148,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,149
+149,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,150
+150,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,151
+151,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,152
+152,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,153
+153,fronx automatic 2025,fronx ,2760,5,Petrol, Automatic,552.0,vizag,Mid-Range,154
+154,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,155
+155,mahindra xuv 3xo sunroof,mahindra ,3168,5,Diesel, Manual,633.6,hyderabad,Mid-Range,156
+156,ertiga cng 2024,ertiga ,3264,7,CNG, Manual,466.2857142857143,warangal,Mid-Range,157
+157,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,158
+158,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,159
+159,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,160
+160,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,161
+161,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,162
+162,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,163
+163,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,164
+164,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,165
+165,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,166
+166,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,167
+167,igins automatic,igins ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,168
+168,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,169
+169,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,170
+170,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,171
+171,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,172
+172,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,173
+173,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,174
+174,fronx automatic 2025,fronx ,2760,5,Petrol, Automatic,552.0,vizag,Mid-Range,175
+175,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,176
+176,mahindra xuv 3xo sunroof,mahindra ,3168,5,Diesel, Manual,633.6,hyderabad,Mid-Range,177
+177,ertiga cng 2024,ertiga ,3264,7,CNG, Manual,466.2857142857143,warangal,Mid-Range,178
+178,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,179
+179,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,180
+180,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,181
+181,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,182
+182,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,183
+183,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,184
+184,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,185
+185,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,186
+186,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,187
+187,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,188
+188,igins automatic,igins ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,189
+189,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,190
+190,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,191
+191,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,192
+192,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,193
+193,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,194
+194,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,195
+195,fronx automatic 2025,fronx ,2760,5,Petrol, Automatic,552.0,vizag,Mid-Range,196
+196,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,197
+197,mahindra xuv 3xo sunroof,mahindra ,3168,5,Diesel, Manual,633.6,hyderabad,Mid-Range,198
+198,ertiga cng 2024,ertiga ,3264,7,CNG, Manual,466.2857142857143,warangal,Mid-Range,199
+199,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,200
+200,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,201
+201,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,202
+202,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,203
+203,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,204
+204,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,205
+205,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,206
+206,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,207
+207,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,208
+208,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,209
+209,igins automatic,igins ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,210
+210,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,211
+211,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,212
+212,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,213
+213,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,214
+214,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,215
+215,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,216
+216,fronx automatic 2025,fronx ,2760,5,Petrol, Automatic,552.0,vizag,Mid-Range,217
+217,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,218
+218,mahindra xuv 3xo sunroof,mahindra ,3168,5,Diesel, Manual,633.6,hyderabad,Mid-Range,219
+219,ertiga cng 2024,ertiga ,3264,7,CNG, Manual,466.2857142857143,warangal,Mid-Range,220
+220,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,221
+221,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,222
+222,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,223
+223,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,224
+224,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,225
+225,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,226
+226,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,227
+227,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,228
+228,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,229
+229,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,230
+230,igins automatic,igins ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,231
+231,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,232
+232,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,233
+233,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,234
+234,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,235
+235,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,236
+236,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,237
+237,fronx automatic 2025,fronx ,2760,5,Petrol, Automatic,552.0,vizag,Mid-Range,238
+238,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,239
+239,mahindra xuv 3xo sunroof,mahindra ,3168,5,Diesel, Manual,633.6,hyderabad,Mid-Range,240
+240,ertiga cng 2024,ertiga ,3264,7,CNG, Manual,466.2857142857143,warangal,Mid-Range,241
+241,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,242
+242,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,243
+243,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,244
+244,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,245
+245,renault kwid,renault ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,246
+246,hyundai santro,hyundai ,1584,5,Petrol, Manual,316.8,vizag,Budget,247
+247,datsun go plus,datsun ,1584,5,Petrol, Manual,316.8,warangal,Budget,248
+248,hyundai eon,hyundai ,1584,5,Petrol, Manual,316.8,vijayawada,Budget,249
+249,maruthi alto 2025,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,250
+250,maruthi s presso 2025,maruthi ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,251
+251,maruthi wagon r 2024,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,252
+252,maruthi wagon r 2025,maruthi ,1776,5,Petrol, Manual,355.2,vizag,Budget,253
+253,maruthi alto 2024,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,254
+254,maruthi celerio 2024,maruthi ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,255
+255,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,256
+256,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,257
+257,wagon r automatic,wagon ,1776,5,Petrol, Automatic,355.2,hyderabad,Budget,258
+258,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,259
+259,celerio automatic,celerio ,1776,5,Petrol, Automatic,355.2,warangal,Budget,260
+260,renault kwid automatic,renault ,1776,5,Petrol, Automatic,355.2,vizag,Budget,261
+261,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,262
+262,maruthi ignis 2024,maruthi ,1848,5,Petrol, Manual,369.6,vizag,Budget,263
+263,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,264
+264,wagon r automatic 2025,wagon ,1992,5,Petrol, Automatic,398.4,warangal,Budget,265
+265,alto automatic 2024,alto ,1992,5,Petrol, Automatic,398.4,vizag,Budget,266
+266,celerio automatic 2024,celerio ,1992,5,Petrol, Automatic,398.4,hyderabad,Budget,267
+267,wagon r automatic 2024,wagon ,1992,5,Petrol, Automatic,398.4,vijayawada,Budget,268
+268,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,269
+269,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,270
+270,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,271
+271,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,272
+272,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,273
+273,tata tiago,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,274
+274,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,275
+275,tata tigor,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,276
+276,maruthi swift dzire,maruthi ,2088,5,Diesel, Manual,417.6,vijayawada,Mid-Range,277
+277,maruthi dzire 2025,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,278
+278,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,279
+279,renault kiger 2025,renault ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,280
+280,tata punch 2025,tata ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,281
+281,tata tiago 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,282
+282,tata tiago 2025,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,283
+283,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,284
+284,maruthi igins 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,285
+285,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,286
+286,tata altroz 2024,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,287
+287,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,288
+288,dzire automatic,dzire ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,289
+289,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,290
+290,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,291
+291,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,292
+292,maruthi eeco,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,293
+293,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,294
+294,punch automatic,punch ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,295
+295,swift automatic,swift ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,296
+296,toyota glanza,toyota ,2184,5,Petrol, Manual,436.8,vijayawada,Mid-Range,297
+297,tigor automatic,tigor ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,298
+298,ford freestyle,ford ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,299
+299,tiago automatic,tiago ,2184,5,Petrol, Automatic,436.8,vizag,Mid-Range,300
+300,i10 automatic,i10 ,2184,5,Petrol, Automatic,436.8,hyderabad,Mid-Range,301
+301,honda city,honda ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,302
+302,hyundai xcent,hyundai ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,303
+303,tata altroz 2025,tata ,2280,5,CNG, Manual,456.0,warangal,Mid-Range,304
+304,renault tribber,renault ,2280,7,Petrol, Manual,325.7142857142857,vijayawada,Mid-Range,305
+305,maruthi baleno diesel,maruthi ,2280,5,Diesel, Manual,456.0,hyderabad,Mid-Range,306
+306,maruthi ciaz diesel,maruthi ,2280,5,Diesel, Manual,456.0,warangal,Mid-Range,307
+307,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,308
+308,maruthi swift diesel,maruthi ,2280,5,Diesel, Manual,456.0,hyderabad,Mid-Range,309
+309,honda mobilio,honda ,2280,7,Petrol, Manual,325.7142857142857,vijayawada,Mid-Range,310
+310,dzire automatic 2025,dzire ,2376,5,Petrol, Automatic,475.2,warangal,Mid-Range,311
+311,grand nios 2025,grand ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,312
+312,honda amaze 2025,honda ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,313
+313,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,314
+314,maruthi eeco 2025,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,315
+315,nissan magnite 2025,nissan ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,316
+316,dzire automatic 2024,dzire ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,317
+317,honda amaze 2024,honda ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,318
+318,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,319
+319,nissan magnite 2024,nissan ,2376,5,Petrol, Manual,475.2,vizag,Mid-Range,320
+320,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,321
+321,tigor automatic 2024,tigor ,2376,5,CNG, Automatic,475.2,vijayawada,Mid-Range,322
+322,toyota glanza 2024,toyota ,2376,5,Petrol, Manual,475.2,vizag,Mid-Range,323
+323,baleno automatic,baleno ,2376,5,Petrol, Automatic,475.2,hyderabad,Mid-Range,324
+324,grand nios automatic,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,325
+325,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,326
+326,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,327
+327,maruthi fronx,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,328
+328,punch sunroof,punch ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,329
+329,maruthi s cross,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,330
+330,volkswagen polo,volkswagen ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,331
+331,amaze automatic,amaze ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,332
+332,ford ecosport,ford ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,333
+333,renault tribber 2025,renault ,2472,7,Petrol, Manual,353.14285714285717,vijayawada,Mid-Range,334
+334,renault tribber 2024,renault ,2472,7,Petrol, Manual,353.14285714285717,hyderabad,Mid-Range,335
+335,tribber automatic,tribber ,2472,7,Petrol, Automatic,353.14285714285717,vijayawada,Mid-Range,336
+336,grand nios automatic 2024,grand ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,337
+337,punch sunroof automatic 2024,punch ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,338
+338,brezza sunroof,brezza ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,339
+339,grand vitara,grand ,2496,5,Petrol, Manual,499.2,vizag,Mid-Range,340
+340,honda amaze automatic,honda ,2496,5,Petrol, Manual,499.2,hyderabad,Mid-Range,341
+341,i20 sunroof,i20 ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,342
+342,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,343
+343,maruthi ciaz,maruthi ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,344
+344,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,345
+345,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,346
+346,xuv 300 sunroof,xuv ,2496,5,Petrol, Manual,499.2,hyderabad,Mid-Range,347
+347,hyundai aura cng,hyundai ,2496,5,CNG, Manual,499.2,vijayawada,Mid-Range,348
+348,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,349
+349,honda amaze diesel,honda ,2496,5,Diesel, Manual,499.2,vijayawada,Mid-Range,350
+350,ecosport sunroof automatic,ecosport ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,351
+351,altroz sunroof 2025,altroz ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,352
+352,baleno automatic 2025,baleno ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,353
+353,dzire sunroof 2025,dzire ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,354
+354,hyundai i20 2025,hyundai ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,355
+355,magnite automatic 2025,magnite ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,356
+356,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,357
+357,punch automatic 2025,punch ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,358
+358,altroz sunroof 2024,altroz ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,359
+359,curv sunroof 2024,curv ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,360
+360,dzire sunroof,dzire ,2568,5,Petrol, Manual,513.6,vijayawada,Mid-Range,361
+361,maruthi brezza 2024,maruthi ,2568,5,Petrol, Manual,513.6,vijayawada,Mid-Range,362
+362,maruthi brezza 2025,maruthi ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,363
+363,maruthi fronx 2024,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,364
+364,punch automatic 2024,punch ,2568,5,Petrol, Automatic,513.6,vizag,Mid-Range,365
+365,punch sunroof 2024,punch ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,366
+366,fronx automatic,fronx ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,367
+367,honda jazz automatic,honda ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,368
+368,i20 automatic,i20 ,2568,5,Petrol, Automatic,513.6,vizag,Mid-Range,369
+369,s cross automatic,s ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,370
+370,honda city sunroof diesel,honda ,2568,5,Diesel, Manual,513.6,vizag,Mid-Range,371
+371,polo automatic,polo ,2568,5,Petrol, Automatic,513.6,hyderabad,Mid-Range,372
+372,altroz sunroof,altroz ,2616,5,CNG, Manual,523.2,hyderabad,Mid-Range,373
+373,hyundai i20 diesel,hyundai ,2616,5,Diesel, Manual,523.2,hyderabad,Mid-Range,374
+374,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,375
+375,maruthi s cross diesel,maruthi ,2616,5,Diesel, Manual,523.2,vizag,Mid-Range,376
+376,i20 sunroof 2025,i20 ,2688,4,Petrol, Manual,672.0,vizag,Mid-Range,377
+377,mahindra xuv 300 2025,mahindra ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,378
+378,grand vitara 2024,grand ,2688,5,Petrol, Manual,537.6,vizag,Mid-Range,379
+379,hyundai exter 2024,hyundai ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,380
+380,hyundai venue 2025,hyundai ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,381
+381,i20 sunroof 2024,i20 ,2688,5,Petrol, Manual,537.6,warangal,Mid-Range,382
+382,tata nexon 2024,tata ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,383
+383,ciaz automatic,ciaz ,2688,5,Petrol, Automatic,537.6,vizag,Mid-Range,384
+384,fronx automatic 2024,fronx ,2760,5,Petrol, Automatic,552.0,warangal,Mid-Range,385
+385,mahindra 3x0 sunroof 2024,mahindra ,2784,5,Petrol, Manual,556.8,hyderabad,Mid-Range,386
+386,exter sunroof,exter ,2784,5,Petrol, Manual,556.8,vijayawada,Mid-Range,387
+387,nexon sunroof,nexon ,2784,5,Petrol, Manual,556.8,warangal,Mid-Range,388
+388,venue sunroof,venue ,2784,5,Petrol, Manual,556.8,vizag,Mid-Range,389
+389,xuv 300 sunroof diesel,xuv ,2784,5,Diesel, Manual,556.8,vizag,Mid-Range,390
+390,ecosport sunroof diesel,ecosport ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,391
+391,breeza automatic diesel,breeza ,2808,5,Diesel, Automatic,561.6,vijayawada,Mid-Range,392
+392,altroz sunroof 2025 diesel,altroz ,2856,5,Diesel, Manual,571.2,vizag,Mid-Range,393
+393,nexon automatic 2025,nexon ,2880,5,Petrol, Automatic,576.0,vijayawada,Mid-Range,394
+394,nexon automatic,nexon ,2880,5,Petrol, Automatic,576.0,hyderabad,Mid-Range,395
+395,vitara automatic 2024,vitara ,2880,5,Petrol, Automatic,576.0,warangal,Mid-Range,396
+396,exter sunroof 2025,exter ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,397
+397,nexon sunroof 2025,nexon ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,398
+398,sonet sunroof 2025,sonet ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,399
+399,exter sunroof 2024,exter ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,400
+400,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,401
+401,nexon sunroof automatic 2024,nexon ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,402
+402,sonet sunroof 2024,sonet ,2976,5,Petrol, Manual,595.2,warangal,Mid-Range,403
+403,sonet sunroof imt 2024,sonet ,2976,5,Petrol, IMT,595.2,vizag,Mid-Range,404
+404,tata nexon sunroof,tata ,2976,5,Diesel, Manual,595.2,hyderabad,Mid-Range,405
+405,venue sunroof 2024,venue ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,406
+406,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,407
+407,exter sunroof automatic,exter ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,408
+408,jimny compact 4x4 suv automatic,jimny ,2976,5,Petrol, Manual,595.2,hyderabad,Mid-Range,409
+409,maruthi xl6,maruthi ,2976,7,Petrol, Manual,425.14285714285717,vijayawada,Mid-Range,410
+410,nexon sunroof automatic,nexon ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,411
+411,seltos sunroof imt,seltos ,2976,5,Petrol, IMT,595.2,vizag,Mid-Range,412
+412,sonet sunroof imt,sonet ,2976,5,Petrol, IMT,595.2,hyderabad,Mid-Range,413
+413,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,414
+414,venue sunroof diesel,venue ,3024,5,Diesel, Manual,604.8,hyderabad,Mid-Range,415
+415,sonet sunroof diesel,sonet ,3024,5,Diesel, Manual,604.8,vijayawada,Mid-Range,416
+416,nexon sunroof diesel,nexon ,3024,5,Diesel, Manual,604.8,warangal,Mid-Range,417
+417,i20 sunroof automatic,i20 ,3072,5,Petrol, Automatic,614.4,hyderabad,Mid-Range,418
+418,sonet sunroof automatic diesel,sonet ,3072,5,Diesel, Automatic,614.4,vizag,Mid-Range,419
+419,nexon automatic diesel,nexon ,3072,5,Diesel, Automatic,614.4,vijayawada,Mid-Range,420
+420,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,421
+421,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,422
+422,exter sunroof automatic 2024,exter ,3168,5,Petrol, Automatic,633.6,vijayawada,Mid-Range,423
+423,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,424
+424,maruthi xl6 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,425
+425,ertiga automatic,ertiga ,3168,7,Petrol, Automatic,452.57142857142856,vizag,Mid-Range,426
+426,xl6 automatic,xl6 ,3168,7,Petrol, Automatic,452.57142857142856,hyderabad,Mid-Range,427
+427,toyota innova diesel,toyota ,3168,7,Diesel, Manual,452.57142857142856,vijayawada,Mid-Range,428
+428,toyota rumion 2024,toyota ,3192,7,Petrol, Manual,456.0,vizag,Mid-Range,429
+429,sonet sunroof 2025 diesel,sonet ,3216,5,Diesel, Manual,643.2,vizag,Mid-Range,430
+430,bolero neo diesel,bolero ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,431
+431,maruthi ertiga diesel,maruthi ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,432
+432,mahindra tuv 300 diesel,mahindra ,3216,8,Diesel, Manual,402.0,warangal,Mid-Range,433
+433,volkswagen taigun 2024,volkswagen ,3288,5,Petrol, Automatic,657.6,vizag,Mid-Range,434
+434,bolero neo automatic,bolero ,3360,7,Diesel, Manual,480.0,warangal,Mid-Range,435
+435,ertiga automatic 2024,ertiga ,3360,7,Petrol, Automatic,480.0,vijayawada,Mid-Range,436
+436,bolero neo 2025 diesel,bolero ,3408,7,Diesel, Manual,486.85714285714283,warangal,Mid-Range,437
+437,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,438
+438,maruthi ertiga cng 2025,maruthi ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,439
+439,bolero neo 2024 diesel,bolero ,3408,7,Diesel, Manual,486.85714285714283,vizag,Mid-Range,440
+440,ertiga cng 2024,ertiga ,3408,7,CNG, Manual,486.85714285714283,warangal,Mid-Range,441
+441,mahindra xuv 3xo sunroof automatic 2025,mahindra ,3432,5,Petrol, Automatic,686.4,vijayawada,Mid-Range,442
+442,mahindra xuv 3xo sunroof automatic 2024,mahindra ,3432,5,Petrol, Automatic,686.4,hyderabad,Mid-Range,443
+443,skoda slavia 2025,skoda ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,444
+444,tata nexon sunroof automatic ev 2024,tata ,3480,5,Electric, Automatic,696.0,vizag,Mid-Range,445
+445,kia carens,kia ,3480,8,Petrol, Manual,435.0,hyderabad,Mid-Range,446
+446,xuv 300 sunroof automatic diesel,xuv ,3480,5,Diesel, Automatic,696.0,vizag,Mid-Range,447
+447,mahindra thar,mahindra ,3480,5,Petrol, Automatic,696.0,hyderabad,Mid-Range,448
+448,seltos sunroof,seltos ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,449
+449,hyundai creta,hyundai ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,450
+450,hyundai creta 2025,hyundai ,3672,5,Petrol, Manual,734.4,vizag,Premium,451
+451,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,452
+452,kia carens 2025 diesel,kia ,3672,7,Diesel, Manual,524.5714285714286,warangal,Premium,453
+453,mahindra xuv 3xo sunroof automatic 2025 diesel,mahindra ,3672,5,Diesel, Automatic,734.4,vijayawada,Premium,454
+454,hyundai creta 2024,hyundai ,3672,5,Petrol, Manual,734.4,hyderabad,Premium,455
+455,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,456
+456,kia carens 2024 diesel,kia ,3672,7,Diesel, Manual,524.5714285714286,vizag,Premium,457
+457,thar automatic,thar ,3672,5,Petrol, Automatic,734.4,hyderabad,Premium,458
+458,mahindra bolero neo,mahindra ,3672,7,Diesel, Manual,524.5714285714286,vijayawada,Premium,459
+459,verna automatic,verna ,3672,5,Diesel, Automatic,734.4,hyderabad,Premium,460
+460,mahindra thar diesel,mahindra ,3720,4,Diesel, Manual,930.0,warangal,Premium,461
+461,kia carens diesel,kia ,3720,7,Diesel, Manual,531.4285714285714,vizag,Premium,462
+462,mahindra xuv 500,mahindra ,3720,7,Diesel, Manual,531.4285714285714,vijayawada,Premium,463
+463,mg hector diesel,mg ,3720,5,Diesel, Manual,744.0,hyderabad,Premium,464
+464,hyundai creta diesel,hyundai ,3720,5,Diesel, Manual,744.0,hyderabad,Premium,465
+465,mahindra xuv 500 diesel,mahindra ,3720,7,Diesel, Manual,531.4285714285714,vizag,Premium,466
+466,hyundai verna diesel,hyundai ,3720,5,Diesel, Manual,744.0,vizag,Premium,467
+467,syros sunroof 2024,syros ,3768,5,Petrol, Manual,753.6,vizag,Premium,468
+468,mahindra 3x0 sunroof 2025 diesel,mahindra ,3984,5,Diesel, Manual,796.8,warangal,Premium,469
+469,mahindra thar 2025 diesel,mahindra ,3984,5,Diesel, Manual,796.8,hyderabad,Premium,470
+470,mahindra thar 2024 diesel,mahindra ,3984,5,Diesel, Manual,796.8,hyderabad,Premium,471
+471,thar automatic 2024,thar ,3984,4,Petrol, Automatic,996.0,warangal,Premium,472
+472,astor sunroof,astor ,3984,5,Petrol, Manual,796.8,hyderabad,Premium,473
+473,hector sunroof,hector ,3984,5,Petrol, Manual,796.8,hyderabad,Premium,474
+474,seltos sunroof automatic,seltos ,3984,5,Petrol, Automatic,796.8,hyderabad,Premium,475
+475,skoda kushaq sunroof,skoda ,3984,5,Petrol, Manual,796.8,warangal,Premium,476
+476,kia seltos imt sunroof,kia ,3984,5,Petrol, IMT,796.8,warangal,Premium,477
+477,thar automatic diesel,thar ,3984,4,Diesel, Automatic,996.0,vizag,Premium,478
+478,creta sunroof 2025,creta ,4176,5,Petrol, Manual,835.2,warangal,Premium,479
+479,creta sunroof 2024,creta ,4176,5,Petrol, Manual,835.2,hyderabad,Premium,480
+480,thar automatic 2024 diesel,thar ,4176,7,Diesel, Automatic,596.5714285714286,vijayawada,Premium,481
+481,elevate sunroof automatic,elevate ,4176,5,Petrol, Automatic,835.2,warangal,Premium,482
+482,verna sunroof diesel,verna ,4224,5,Diesel, Manual,844.8,vijayawada,Premium,483
+483,kia carens imt 2024,kia ,4248,7,Petrol, IMT,606.8571428571429,vijayawada,Premium,484
+484,verna sunroof automatic,verna ,4488,5,Petrol, Automatic,897.6,vizag,Premium,485
+485,verna sunroof automatic diesel,verna ,4488,5,Diesel, Automatic,897.6,hyderabad,Premium,486
+486,toyota innova crysta diesel,toyota ,4488,7,Diesel, Manual,641.1428571428571,vizag,Premium,487
+487,carens sunroof 2025,carens ,4680,7,Petrol, Manual,668.5714285714286,hyderabad,Premium,488
+488,carens sunroof 2024,carens ,4680,7,Petrol, Manual,668.5714285714286,vizag,Premium,489
+489,verna sunroof automatic 2024,verna ,4680,5,Petrol, Automatic,936.0,warangal,Premium,490
+490,xuv 700 ax5 sunroof diesel,xuv ,4680,7,Diesel, Manual,668.5714285714286,vijayawada,Premium,491
+491,crysta automatic diesel,crysta ,4680,7,Diesel, Automatic,668.5714285714286,warangal,Premium,492
+492,xuv 500 automatic diesel,xuv ,4776,7,Diesel, Automatic,682.2857142857143,vizag,Premium,493
+493,xuv 700 ax7 sunroof diesel,xuv ,4992,7,Diesel, Manual,713.1428571428571,warangal,Premium,494
+494,alcazar sunroff diesel,alcazar ,4992,7,Diesel, Manual,713.1428571428571,warangal,Premium,495
+495,xuv 500 sunroof w 11 diesel,xuv ,4992,7,Diesel, Manual,713.1428571428571,hyderabad,Premium,496
+496,xuv 700 ax7 sunroof,xuv ,4992,7,Petrol, Manual,713.1428571428571,vizag,Premium,497
+497,mg zs ev automatic,mg ,4992,5,Electric, Automatic,998.4,hyderabad,Premium,498
+498,xuv 700 ax7 sunroof 2024,xuv ,5472,7,Petrol, Manual,781.7142857142857,vijayawada,Premium,499
+499,thar roxx sunroof automatic 2025 diesel,thar ,5976,5,Diesel, Automatic,1195.2,warangal,Premium,500
+500,thar roxx automatic 2024 diesel,thar ,5976,5,Diesel, Automatic,1195.2,warangal,Premium,501
+501,hector plus sunroof,hector ,6000,6,Diesel, Manual,1000.0,warangal,Premium,502
+502,xuv 700 ax7 sunroof 2025 diesel,xuv ,6192,8,Diesel, Manual,774.0,vizag,Premium,503
+503,xuv 700 ax7 sunroof 2024 diesel,xuv ,6192,7,Diesel, Manual,884.5714285714286,hyderabad,Premium,504
+504,thar rox sunroof automatic 2025 diesel,thar ,6360,5,Diesel, Automatic,1272.0,hyderabad,Premium,505
+505,safari sunroof automatic 2024 diesel,safari ,6384,7,Diesel, Automatic,912.0,vizag,Premium,506
+506,xuv 700 ax5 sunroof automatic 2024 diesel,xuv ,6384,7,Diesel, Automatic,912.0,hyderabad,Premium,507
+507,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,508
+508,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,509
+509,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,510
+510,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,511
+511,renault kwid,renault ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,512
+512,hyundai santro,hyundai ,1584,5,Petrol, Manual,316.8,vizag,Budget,513
+513,datsun go plus,datsun ,1584,5,Petrol, Manual,316.8,warangal,Budget,514
+514,hyundai eon,hyundai ,1584,5,Petrol, Manual,316.8,vijayawada,Budget,515
+515,maruthi alto 2025,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,516
+516,maruthi s presso 2025,maruthi ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,517
+517,maruthi wagon r 2024,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,518
+518,maruthi wagon r 2025,maruthi ,1776,5,Petrol, Manual,355.2,vizag,Budget,519
+519,maruthi alto 2024,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,520
+520,maruthi celerio 2024,maruthi ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,521
+521,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,522
+522,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,523
+523,wagon r automatic,wagon ,1776,5,Petrol, Automatic,355.2,hyderabad,Budget,524
+524,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,525
+525,celerio automatic,celerio ,1776,5,Petrol, Automatic,355.2,warangal,Budget,526
+526,renault kwid automatic,renault ,1776,5,Petrol, Automatic,355.2,vizag,Budget,527
+527,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,528
+528,maruthi ignis 2024,maruthi ,1848,5,Petrol, Manual,369.6,vizag,Budget,529
+529,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,530
+530,wagon r automatic 2025,wagon ,1992,5,Petrol, Automatic,398.4,warangal,Budget,531
+531,alto automatic 2024,alto ,1992,5,Petrol, Automatic,398.4,vizag,Budget,532
+532,celerio automatic 2024,celerio ,1992,5,Petrol, Automatic,398.4,hyderabad,Budget,533
+533,wagon r automatic 2024,wagon ,1992,5,Petrol, Automatic,398.4,vijayawada,Budget,534
+534,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,535
+535,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,536
+536,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,537
+537,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,538
+538,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,539
+539,tata tiago,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,540
+540,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,541
+541,tata tigor,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,542
+542,maruthi swift dzire,maruthi ,2088,5,Diesel, Manual,417.6,vijayawada,Mid-Range,543
+543,maruthi dzire 2025,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,544
+544,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,545
+545,renault kiger 2025,renault ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,546
+546,tata punch 2025,tata ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,547
+547,tata tiago 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,548
+548,tata tiago 2025,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,549
+549,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,550
+550,maruthi igins 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,551
+551,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,552
+552,tata altroz 2024,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,553
+553,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,554
+554,dzire automatic,dzire ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,555
+555,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,556
+556,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,557
+557,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,558
+558,maruthi eeco,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,559
+559,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,560
+560,punch automatic,punch ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,561
+561,swift automatic,swift ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,562
+562,toyota glanza,toyota ,2184,5,Petrol, Manual,436.8,vijayawada,Mid-Range,563
+563,tigor automatic,tigor ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,564
+564,ford freestyle,ford ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,565
+565,tiago automatic,tiago ,2184,5,Petrol, Automatic,436.8,vizag,Mid-Range,566
+566,i10 automatic,i10 ,2184,5,Petrol, Automatic,436.8,hyderabad,Mid-Range,567
+567,honda city,honda ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,568
+568,hyundai xcent,hyundai ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,569
+569,tata altroz 2025,tata ,2280,5,CNG, Manual,456.0,warangal,Mid-Range,570
+570,renault tribber,renault ,2280,7,Petrol, Manual,325.7142857142857,vijayawada,Mid-Range,571
+571,maruthi baleno diesel,maruthi ,2280,5,Diesel, Manual,456.0,hyderabad,Mid-Range,572
+572,maruthi ciaz diesel,maruthi ,2280,5,Diesel, Manual,456.0,warangal,Mid-Range,573
+573,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,574
+574,maruthi swift diesel,maruthi ,2280,5,Diesel, Manual,456.0,hyderabad,Mid-Range,575
+575,honda mobilio,honda ,2280,7,Petrol, Manual,325.7142857142857,vijayawada,Mid-Range,576
+576,dzire automatic 2025,dzire ,2376,5,Petrol, Automatic,475.2,warangal,Mid-Range,577
+577,grand nios 2025,grand ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,578
+578,honda amaze 2025,honda ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,579
+579,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,580
+580,maruthi eeco 2025,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,581
+581,nissan magnite 2025,nissan ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,582
+582,dzire automatic 2024,dzire ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,583
+583,honda amaze 2024,honda ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,584
+584,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,585
+585,nissan magnite 2024,nissan ,2376,5,Petrol, Manual,475.2,vizag,Mid-Range,586
+586,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,587
+587,tigor automatic 2024,tigor ,2376,5,CNG, Automatic,475.2,vijayawada,Mid-Range,588
+588,toyota glanza 2024,toyota ,2376,5,Petrol, Manual,475.2,vizag,Mid-Range,589
+589,baleno automatic,baleno ,2376,5,Petrol, Automatic,475.2,hyderabad,Mid-Range,590
+590,grand nios automatic,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,591
+591,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,592
+592,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,593
+593,maruthi fronx,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,594
+594,punch sunroof,punch ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,595
+595,maruthi s cross,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,596
+596,volkswagen polo,volkswagen ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,597
+597,amaze automatic,amaze ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,598
+598,ford ecosport,ford ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,599
+599,renault tribber 2025,renault ,2472,7,Petrol, Manual,353.14285714285717,vijayawada,Mid-Range,600
+600,renault tribber 2024,renault ,2472,7,Petrol, Manual,353.14285714285717,hyderabad,Mid-Range,601
+601,tribber automatic,tribber ,2472,7,Petrol, Automatic,353.14285714285717,vijayawada,Mid-Range,602
+602,grand nios automatic 2024,grand ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,603
+603,punch sunroof automatic 2024,punch ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,604
+604,brezza sunroof,brezza ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,605
+605,grand vitara,grand ,2496,5,Petrol, Manual,499.2,vizag,Mid-Range,606
+606,honda amaze automatic,honda ,2496,5,Petrol, Manual,499.2,hyderabad,Mid-Range,607
+607,i20 sunroof,i20 ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,608
+608,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,609
+609,maruthi ciaz,maruthi ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,610
+610,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,611
+611,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,612
+612,xuv 300 sunroof,xuv ,2496,5,Petrol, Manual,499.2,hyderabad,Mid-Range,613
+613,hyundai aura cng,hyundai ,2496,5,CNG, Manual,499.2,vijayawada,Mid-Range,614
+614,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,615
+615,honda amaze diesel,honda ,2496,5,Diesel, Manual,499.2,vijayawada,Mid-Range,616
+616,ecosport sunroof automatic,ecosport ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,617
+617,altroz sunroof 2025,altroz ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,618
+618,baleno automatic 2025,baleno ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,619
+619,dzire sunroof 2025,dzire ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,620
+620,hyundai i20 2025,hyundai ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,621
+621,magnite automatic 2025,magnite ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,622
+622,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,623
+623,punch automatic 2025,punch ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,624
+624,altroz sunroof 2024,altroz ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,625
+625,curv sunroof 2024,curv ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,626
+626,dzire sunroof,dzire ,2568,5,Petrol, Manual,513.6,vijayawada,Mid-Range,627
+627,maruthi brezza 2024,maruthi ,2568,5,Petrol, Manual,513.6,vijayawada,Mid-Range,628
+628,maruthi brezza 2025,maruthi ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,629
+629,maruthi fronx 2024,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,630
+630,punch automatic 2024,punch ,2568,5,Petrol, Automatic,513.6,vizag,Mid-Range,631
+631,punch sunroof 2024,punch ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,632
+632,fronx automatic,fronx ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,633
+633,honda jazz automatic,honda ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,634
+634,i20 automatic,i20 ,2568,5,Petrol, Automatic,513.6,vizag,Mid-Range,635
+635,s cross automatic,s ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,636
+636,honda city sunroof diesel,honda ,2568,5,Diesel, Manual,513.6,vizag,Mid-Range,637
+637,polo automatic,polo ,2568,5,Petrol, Automatic,513.6,hyderabad,Mid-Range,638
+638,altroz sunroof,altroz ,2616,5,CNG, Manual,523.2,hyderabad,Mid-Range,639
+639,hyundai i20 diesel,hyundai ,2616,5,Diesel, Manual,523.2,hyderabad,Mid-Range,640
+640,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,641
+641,maruthi s cross diesel,maruthi ,2616,5,Diesel, Manual,523.2,vizag,Mid-Range,642
+642,i20 sunroof 2025,i20 ,2688,4,Petrol, Manual,672.0,vizag,Mid-Range,643
+643,mahindra xuv 300 2025,mahindra ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,644
+644,grand vitara 2024,grand ,2688,5,Petrol, Manual,537.6,vizag,Mid-Range,645
+645,hyundai exter 2024,hyundai ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,646
+646,hyundai venue 2025,hyundai ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,647
+647,i20 sunroof 2024,i20 ,2688,5,Petrol, Manual,537.6,warangal,Mid-Range,648
+648,tata nexon 2024,tata ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,649
+649,ciaz automatic,ciaz ,2688,5,Petrol, Automatic,537.6,vizag,Mid-Range,650
+650,fronx automatic 2024,fronx ,2760,5,Petrol, Automatic,552.0,warangal,Mid-Range,651
+651,mahindra 3x0 sunroof 2024,mahindra ,2784,5,Petrol, Manual,556.8,hyderabad,Mid-Range,652
+652,exter sunroof,exter ,2784,5,Petrol, Manual,556.8,vijayawada,Mid-Range,653
+653,nexon sunroof,nexon ,2784,5,Petrol, Manual,556.8,warangal,Mid-Range,654
+654,venue sunroof,venue ,2784,5,Petrol, Manual,556.8,vizag,Mid-Range,655
+655,xuv 300 sunroof diesel,xuv ,2784,5,Diesel, Manual,556.8,vizag,Mid-Range,656
+656,ecosport sunroof diesel,ecosport ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,657
+657,breeza automatic diesel,breeza ,2808,5,Diesel, Automatic,561.6,vijayawada,Mid-Range,658
+658,altroz sunroof 2025 diesel,altroz ,2856,5,Diesel, Manual,571.2,vizag,Mid-Range,659
+659,nexon automatic 2025,nexon ,2880,5,Petrol, Automatic,576.0,vijayawada,Mid-Range,660
+660,nexon automatic,nexon ,2880,5,Petrol, Automatic,576.0,hyderabad,Mid-Range,661
+661,vitara automatic 2024,vitara ,2880,5,Petrol, Automatic,576.0,warangal,Mid-Range,662
+662,exter sunroof 2025,exter ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,663
+663,nexon sunroof 2025,nexon ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,664
+664,sonet sunroof 2025,sonet ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,665
+665,exter sunroof 2024,exter ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,666
+666,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,667
+667,nexon sunroof automatic 2024,nexon ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,668
+668,sonet sunroof 2024,sonet ,2976,5,Petrol, Manual,595.2,warangal,Mid-Range,669
+669,sonet sunroof imt 2024,sonet ,2976,5,Petrol, IMT,595.2,vizag,Mid-Range,670
+670,tata nexon sunroof,tata ,2976,5,Diesel, Manual,595.2,hyderabad,Mid-Range,671
+671,venue sunroof 2024,venue ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,672
+672,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,673
+673,exter sunroof automatic,exter ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,674
+674,jimny compact 4x4 suv automatic,jimny ,2976,5,Petrol, Manual,595.2,hyderabad,Mid-Range,675
+675,maruthi xl6,maruthi ,2976,7,Petrol, Manual,425.14285714285717,vijayawada,Mid-Range,676
+676,nexon sunroof automatic,nexon ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,677
+677,seltos sunroof imt,seltos ,2976,5,Petrol, IMT,595.2,vizag,Mid-Range,678
+678,sonet sunroof imt,sonet ,2976,5,Petrol, IMT,595.2,hyderabad,Mid-Range,679
+679,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,680
+680,venue sunroof diesel,venue ,3024,5,Diesel, Manual,604.8,hyderabad,Mid-Range,681
+681,sonet sunroof diesel,sonet ,3024,5,Diesel, Manual,604.8,vijayawada,Mid-Range,682
+682,nexon sunroof diesel,nexon ,3024,5,Diesel, Manual,604.8,warangal,Mid-Range,683
+683,i20 sunroof automatic,i20 ,3072,5,Petrol, Automatic,614.4,hyderabad,Mid-Range,684
+684,sonet sunroof automatic diesel,sonet ,3072,5,Diesel, Automatic,614.4,vizag,Mid-Range,685
+685,nexon automatic diesel,nexon ,3072,5,Diesel, Automatic,614.4,vijayawada,Mid-Range,686
+686,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,687
+687,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,688
+688,exter sunroof automatic 2024,exter ,3168,5,Petrol, Automatic,633.6,vijayawada,Mid-Range,689
+689,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,690
+690,maruthi xl6 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,691
+691,ertiga automatic,ertiga ,3168,7,Petrol, Automatic,452.57142857142856,vizag,Mid-Range,692
+692,xl6 automatic,xl6 ,3168,7,Petrol, Automatic,452.57142857142856,hyderabad,Mid-Range,693
+693,toyota innova diesel,toyota ,3168,7,Diesel, Manual,452.57142857142856,vijayawada,Mid-Range,694
+694,toyota rumion 2024,toyota ,3192,7,Petrol, Manual,456.0,vizag,Mid-Range,695
+695,sonet sunroof 2025 diesel,sonet ,3216,5,Diesel, Manual,643.2,vizag,Mid-Range,696
+696,bolero neo diesel,bolero ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,697
+697,maruthi ertiga diesel,maruthi ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,698
+698,mahindra tuv 300 diesel,mahindra ,3216,8,Diesel, Manual,402.0,warangal,Mid-Range,699
+699,volkswagen taigun 2024,volkswagen ,3288,5,Petrol, Automatic,657.6,vizag,Mid-Range,700
+700,bolero neo automatic,bolero ,3360,7,Diesel, Manual,480.0,warangal,Mid-Range,701
+701,ertiga automatic 2024,ertiga ,3360,7,Petrol, Automatic,480.0,vijayawada,Mid-Range,702
+702,bolero neo 2025 diesel,bolero ,3408,7,Diesel, Manual,486.85714285714283,warangal,Mid-Range,703
+703,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,704
+704,maruthi ertiga cng 2025,maruthi ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,705
+705,bolero neo 2024 diesel,bolero ,3408,7,Diesel, Manual,486.85714285714283,vizag,Mid-Range,706
+706,ertiga cng 2024,ertiga ,3408,7,CNG, Manual,486.85714285714283,warangal,Mid-Range,707
+707,mahindra xuv 3xo sunroof automatic 2025,mahindra ,3432,5,Petrol, Automatic,686.4,vijayawada,Mid-Range,708
+708,mahindra xuv 3xo sunroof automatic 2024,mahindra ,3432,5,Petrol, Automatic,686.4,hyderabad,Mid-Range,709
+709,skoda slavia 2025,skoda ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,710
+710,tata nexon sunroof automatic ev 2024,tata ,3480,5,Electric, Automatic,696.0,vizag,Mid-Range,711
+711,kia carens,kia ,3480,8,Petrol, Manual,435.0,hyderabad,Mid-Range,712
+712,xuv 300 sunroof automatic diesel,xuv ,3480,5,Diesel, Automatic,696.0,vizag,Mid-Range,713
+713,mahindra thar,mahindra ,3480,5,Petrol, Automatic,696.0,hyderabad,Mid-Range,714
+714,seltos sunroof,seltos ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,715
+715,hyundai creta,hyundai ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,716
+716,hyundai creta 2025,hyundai ,3672,5,Petrol, Manual,734.4,vizag,Premium,717
+717,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,718
+718,kia carens 2025 diesel,kia ,3672,7,Diesel, Manual,524.5714285714286,warangal,Premium,719
+719,mahindra xuv 3xo sunroof automatic 2025 diesel,mahindra ,3672,5,Diesel, Automatic,734.4,vijayawada,Premium,720
+720,hyundai creta 2024,hyundai ,3672,5,Petrol, Manual,734.4,hyderabad,Premium,721
+721,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,722
+722,kia carens 2024 diesel,kia ,3672,7,Diesel, Manual,524.5714285714286,vizag,Premium,723
+723,thar automatic,thar ,3672,5,Petrol, Automatic,734.4,hyderabad,Premium,724
+724,mahindra bolero neo,mahindra ,3672,7,Diesel, Manual,524.5714285714286,vijayawada,Premium,725
+725,verna automatic,verna ,3672,5,Diesel, Automatic,734.4,hyderabad,Premium,726
+726,mahindra thar diesel,mahindra ,3720,4,Diesel, Manual,930.0,warangal,Premium,727
+727,kia carens diesel,kia ,3720,7,Diesel, Manual,531.4285714285714,vizag,Premium,728
+728,mahindra xuv 500,mahindra ,3720,7,Diesel, Manual,531.4285714285714,vijayawada,Premium,729
+729,mg hector diesel,mg ,3720,5,Diesel, Manual,744.0,hyderabad,Premium,730
+730,hyundai creta diesel,hyundai ,3720,5,Diesel, Manual,744.0,hyderabad,Premium,731
+731,mahindra xuv 500 diesel,mahindra ,3720,7,Diesel, Manual,531.4285714285714,vizag,Premium,732
+732,hyundai verna diesel,hyundai ,3720,5,Diesel, Manual,744.0,vizag,Premium,733
+733,syros sunroof 2024,syros ,3768,5,Petrol, Manual,753.6,vizag,Premium,734
+734,mahindra 3x0 sunroof 2025 diesel,mahindra ,3984,5,Diesel, Manual,796.8,warangal,Premium,735
+735,mahindra thar 2025 diesel,mahindra ,3984,5,Diesel, Manual,796.8,hyderabad,Premium,736
+736,mahindra thar 2024 diesel,mahindra ,3984,5,Diesel, Manual,796.8,hyderabad,Premium,737
+737,thar automatic 2024,thar ,3984,4,Petrol, Automatic,996.0,warangal,Premium,738
+738,astor sunroof,astor ,3984,5,Petrol, Manual,796.8,hyderabad,Premium,739
+739,hector sunroof,hector ,3984,5,Petrol, Manual,796.8,hyderabad,Premium,740
+740,seltos sunroof automatic,seltos ,3984,5,Petrol, Automatic,796.8,hyderabad,Premium,741
+741,skoda kushaq sunroof,skoda ,3984,5,Petrol, Manual,796.8,warangal,Premium,742
+742,kia seltos imt sunroof,kia ,3984,5,Petrol, IMT,796.8,warangal,Premium,743
+743,thar automatic diesel,thar ,3984,4,Diesel, Automatic,996.0,vizag,Premium,744
+744,creta sunroof 2025,creta ,4176,5,Petrol, Manual,835.2,warangal,Premium,745
+745,creta sunroof 2024,creta ,4176,5,Petrol, Manual,835.2,hyderabad,Premium,746
+746,thar automatic 2024 diesel,thar ,4176,7,Diesel, Automatic,596.5714285714286,vijayawada,Premium,747
+747,elevate sunroof automatic,elevate ,4176,5,Petrol, Automatic,835.2,warangal,Premium,748
+748,verna sunroof diesel,verna ,4224,5,Diesel, Manual,844.8,vijayawada,Premium,749
+749,kia carens imt 2024,kia ,4248,7,Petrol, IMT,606.8571428571429,vijayawada,Premium,750
+750,verna sunroof automatic,verna ,4488,5,Petrol, Automatic,897.6,vizag,Premium,751
+751,verna sunroof automatic diesel,verna ,4488,5,Diesel, Automatic,897.6,hyderabad,Premium,752
+752,toyota innova crysta diesel,toyota ,4488,7,Diesel, Manual,641.1428571428571,vizag,Premium,753
+753,carens sunroof 2025,carens ,4680,7,Petrol, Manual,668.5714285714286,hyderabad,Premium,754
+754,carens sunroof 2024,carens ,4680,7,Petrol, Manual,668.5714285714286,vizag,Premium,755
+755,verna sunroof automatic 2024,verna ,4680,5,Petrol, Automatic,936.0,warangal,Premium,756
+756,xuv 700 ax5 sunroof diesel,xuv ,4680,7,Diesel, Manual,668.5714285714286,vijayawada,Premium,757
+757,crysta automatic diesel,crysta ,4680,7,Diesel, Automatic,668.5714285714286,warangal,Premium,758
+758,xuv 500 automatic diesel,xuv ,4776,7,Diesel, Automatic,682.2857142857143,vizag,Premium,759
+759,xuv 700 ax7 sunroof diesel,xuv ,4992,7,Diesel, Manual,713.1428571428571,warangal,Premium,760
+760,alcazar sunroff diesel,alcazar ,4992,7,Diesel, Manual,713.1428571428571,warangal,Premium,761
+761,xuv 500 sunroof w 11 diesel,xuv ,4992,7,Diesel, Manual,713.1428571428571,hyderabad,Premium,762
+762,xuv 700 ax7 sunroof,xuv ,4992,7,Petrol, Manual,713.1428571428571,vizag,Premium,763
+763,mg zs ev automatic,mg ,4992,5,Electric, Automatic,998.4,hyderabad,Premium,764
+764,xuv 700 ax7 sunroof 2024,xuv ,5472,7,Petrol, Manual,781.7142857142857,vijayawada,Premium,765
+765,thar roxx sunroof automatic 2025 diesel,thar ,5976,5,Diesel, Automatic,1195.2,warangal,Premium,766
+766,thar roxx automatic 2024 diesel,thar ,5976,5,Diesel, Automatic,1195.2,warangal,Premium,767
+767,hector plus sunroof,hector ,6000,6,Diesel, Manual,1000.0,warangal,Premium,768
+768,xuv 700 ax7 sunroof 2025 diesel,xuv ,6192,8,Diesel, Manual,774.0,vizag,Premium,769
+769,xuv 700 ax7 sunroof 2024 diesel,xuv ,6192,7,Diesel, Manual,884.5714285714286,hyderabad,Premium,770
+770,thar rox sunroof automatic 2025 diesel,thar ,6360,5,Diesel, Automatic,1272.0,hyderabad,Premium,771
+771,safari sunroof automatic 2024 diesel,safari ,6384,7,Diesel, Automatic,912.0,vizag,Premium,772
+772,xuv 700 ax5 sunroof automatic 2024 diesel,xuv ,6384,7,Diesel, Automatic,912.0,hyderabad,Premium,773
+773,maruthi wagon r,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,774
+774,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,775
+775,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,776
+776,maruthi s presso,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,777
+777,renault kwid,renault ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,778
+778,hyundai santro,hyundai ,1584,5,Petrol, Manual,316.8,vizag,Budget,779
+779,datsun go plus,datsun ,1584,5,Petrol, Manual,316.8,warangal,Budget,780
+780,hyundai eon,hyundai ,1584,5,Petrol, Manual,316.8,vijayawada,Budget,781
+781,maruthi alto 2025,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,782
+782,maruthi s presso 2025,maruthi ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,783
+783,maruthi wagon r 2024,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,784
+784,maruthi wagon r 2025,maruthi ,1776,5,Petrol, Manual,355.2,vizag,Budget,785
+785,maruthi alto 2024,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,786
+786,maruthi celerio 2024,maruthi ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,787
+787,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,788
+788,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,789
+789,wagon r automatic,wagon ,1776,5,Petrol, Automatic,355.2,hyderabad,Budget,790
+790,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,791
+791,celerio automatic,celerio ,1776,5,Petrol, Automatic,355.2,warangal,Budget,792
+792,renault kwid automatic,renault ,1776,5,Petrol, Automatic,355.2,vizag,Budget,793
+793,kwid automatic,kwid ,1776,5,Petrol, Automatic,355.2,vijayawada,Budget,794
+794,maruthi ignis 2024,maruthi ,1848,5,Petrol, Manual,369.6,vizag,Budget,795
+795,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,796
+796,wagon r automatic 2025,wagon ,1992,5,Petrol, Automatic,398.4,warangal,Budget,797
+797,alto automatic 2024,alto ,1992,5,Petrol, Automatic,398.4,vizag,Budget,798
+798,celerio automatic 2024,celerio ,1992,5,Petrol, Automatic,398.4,hyderabad,Budget,799
+799,wagon r automatic 2024,wagon ,1992,5,Petrol, Automatic,398.4,vijayawada,Budget,800
+800,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,801
+801,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,802
+802,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,803
+803,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,804
+804,tata punch,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,805
+805,tata tiago,tata ,1992,5,Petrol, Manual,398.4,vizag,Budget,806
+806,tata altroz,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,807
+807,tata tigor,tata ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,808
+808,maruthi swift dzire,maruthi ,2088,5,Diesel, Manual,417.6,vijayawada,Mid-Range,809
+809,maruthi dzire 2025,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,810
+810,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,811
+811,renault kiger 2025,renault ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,812
+812,tata punch 2025,tata ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,813
+813,tata tiago 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,814
+814,tata tiago 2025,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,815
+815,maruthi dzire 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,816
+816,maruthi igins 2024,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,817
+817,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,818
+818,tata altroz 2024,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,819
+819,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,820
+820,dzire automatic,dzire ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,821
+821,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,822
+822,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,823
+823,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,824
+824,maruthi eeco,maruthi ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,825
+825,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,826
+826,punch automatic,punch ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,827
+827,swift automatic,swift ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,828
+828,toyota glanza,toyota ,2184,5,Petrol, Manual,436.8,vijayawada,Mid-Range,829
+829,tigor automatic,tigor ,2184,5,Petrol, Automatic,436.8,vijayawada,Mid-Range,830
+830,ford freestyle,ford ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,831
+831,tiago automatic,tiago ,2184,5,Petrol, Automatic,436.8,vizag,Mid-Range,832
+832,i10 automatic,i10 ,2184,5,Petrol, Automatic,436.8,hyderabad,Mid-Range,833
+833,honda city,honda ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,834
+834,hyundai xcent,hyundai ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,835
+835,tata altroz 2025,tata ,2280,5,CNG, Manual,456.0,warangal,Mid-Range,836
+836,renault tribber,renault ,2280,7,Petrol, Manual,325.7142857142857,vijayawada,Mid-Range,837
+837,maruthi baleno diesel,maruthi ,2280,5,Diesel, Manual,456.0,hyderabad,Mid-Range,838
+838,maruthi ciaz diesel,maruthi ,2280,5,Diesel, Manual,456.0,warangal,Mid-Range,839
+839,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,840
+840,maruthi swift diesel,maruthi ,2280,5,Diesel, Manual,456.0,hyderabad,Mid-Range,841
+841,honda mobilio,honda ,2280,7,Petrol, Manual,325.7142857142857,vijayawada,Mid-Range,842
+842,dzire automatic 2025,dzire ,2376,5,Petrol, Automatic,475.2,warangal,Mid-Range,843
+843,grand nios 2025,grand ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,844
+844,honda amaze 2025,honda ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,845
+845,maruthi baleno 2025,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,846
+846,maruthi eeco 2025,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,847
+847,nissan magnite 2025,nissan ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,848
+848,dzire automatic 2024,dzire ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,849
+849,honda amaze 2024,honda ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,850
+850,maruthi baleno 2024,maruthi ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,851
+851,nissan magnite 2024,nissan ,2376,5,Petrol, Manual,475.2,vizag,Mid-Range,852
+852,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,853
+853,tigor automatic 2024,tigor ,2376,5,CNG, Automatic,475.2,vijayawada,Mid-Range,854
+854,toyota glanza 2024,toyota ,2376,5,Petrol, Manual,475.2,vizag,Mid-Range,855
+855,baleno automatic,baleno ,2376,5,Petrol, Automatic,475.2,hyderabad,Mid-Range,856
+856,grand nios automatic,grand ,2376,5,Petrol, Manual,475.2,vijayawada,Mid-Range,857
+857,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,858
+858,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,859
+859,maruthi fronx,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,860
+860,punch sunroof,punch ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,861
+861,maruthi s cross,maruthi ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,862
+862,volkswagen polo,volkswagen ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,863
+863,amaze automatic,amaze ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,864
+864,ford ecosport,ford ,2376,5,Petrol, Manual,475.2,hyderabad,Mid-Range,865
+865,renault tribber 2025,renault ,2472,7,Petrol, Manual,353.14285714285717,vijayawada,Mid-Range,866
+866,renault tribber 2024,renault ,2472,7,Petrol, Manual,353.14285714285717,hyderabad,Mid-Range,867
+867,tribber automatic,tribber ,2472,7,Petrol, Automatic,353.14285714285717,vijayawada,Mid-Range,868
+868,grand nios automatic 2024,grand ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,869
+869,punch sunroof automatic 2024,punch ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,870
+870,brezza sunroof,brezza ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,871
+871,grand vitara,grand ,2496,5,Petrol, Manual,499.2,vizag,Mid-Range,872
+872,honda amaze automatic,honda ,2496,5,Petrol, Manual,499.2,hyderabad,Mid-Range,873
+873,i20 sunroof,i20 ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,874
+874,kia sonet,kia ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,875
+875,maruthi ciaz,maruthi ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,876
+876,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,877
+877,tata nexon,tata ,2496,5,Petrol, Manual,499.2,warangal,Mid-Range,878
+878,xuv 300 sunroof,xuv ,2496,5,Petrol, Manual,499.2,hyderabad,Mid-Range,879
+879,hyundai aura cng,hyundai ,2496,5,CNG, Manual,499.2,vijayawada,Mid-Range,880
+880,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,881
+881,honda amaze diesel,honda ,2496,5,Diesel, Manual,499.2,vijayawada,Mid-Range,882
+882,ecosport sunroof automatic,ecosport ,2496,5,Petrol, Automatic,499.2,warangal,Mid-Range,883
+883,altroz sunroof 2025,altroz ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,884
+884,baleno automatic 2025,baleno ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,885
+885,dzire sunroof 2025,dzire ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,886
+886,hyundai i20 2025,hyundai ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,887
+887,magnite automatic 2025,magnite ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,888
+888,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,889
+889,punch automatic 2025,punch ,2568,5,Petrol, Automatic,513.6,vijayawada,Mid-Range,890
+890,altroz sunroof 2024,altroz ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,891
+891,curv sunroof 2024,curv ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,892
+892,dzire sunroof,dzire ,2568,5,Petrol, Manual,513.6,vijayawada,Mid-Range,893
+893,maruthi brezza 2024,maruthi ,2568,5,Petrol, Manual,513.6,vijayawada,Mid-Range,894
+894,maruthi brezza 2025,maruthi ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,895
+895,maruthi fronx 2024,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,896
+896,punch automatic 2024,punch ,2568,5,Petrol, Automatic,513.6,vizag,Mid-Range,897
+897,punch sunroof 2024,punch ,2568,5,Petrol, Manual,513.6,vizag,Mid-Range,898
+898,fronx automatic,fronx ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,899
+899,honda jazz automatic,honda ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,900
+900,i20 automatic,i20 ,2568,5,Petrol, Automatic,513.6,vizag,Mid-Range,901
+901,s cross automatic,s ,2568,5,Petrol, Automatic,513.6,warangal,Mid-Range,902
+902,honda city sunroof diesel,honda ,2568,5,Diesel, Manual,513.6,vizag,Mid-Range,903
+903,polo automatic,polo ,2568,5,Petrol, Automatic,513.6,hyderabad,Mid-Range,904
+904,altroz sunroof,altroz ,2616,5,CNG, Manual,523.2,hyderabad,Mid-Range,905
+905,hyundai i20 diesel,hyundai ,2616,5,Diesel, Manual,523.2,hyderabad,Mid-Range,906
+906,maruthi brezza diesel,maruthi ,2616,5,Diesel, Manual,523.2,warangal,Mid-Range,907
+907,maruthi s cross diesel,maruthi ,2616,5,Diesel, Manual,523.2,vizag,Mid-Range,908
+908,i20 sunroof 2025,i20 ,2688,4,Petrol, Manual,672.0,vizag,Mid-Range,909
+909,mahindra xuv 300 2025,mahindra ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,910
+910,grand vitara 2024,grand ,2688,5,Petrol, Manual,537.6,vizag,Mid-Range,911
+911,hyundai exter 2024,hyundai ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,912
+912,hyundai venue 2025,hyundai ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,913
+913,i20 sunroof 2024,i20 ,2688,5,Petrol, Manual,537.6,warangal,Mid-Range,914
+914,tata nexon 2024,tata ,2688,5,Petrol, Manual,537.6,vijayawada,Mid-Range,915
+915,ciaz automatic,ciaz ,2688,5,Petrol, Automatic,537.6,vizag,Mid-Range,916
+916,fronx automatic 2024,fronx ,2760,5,Petrol, Automatic,552.0,warangal,Mid-Range,917
+917,mahindra 3x0 sunroof 2024,mahindra ,2784,5,Petrol, Manual,556.8,hyderabad,Mid-Range,918
+918,exter sunroof,exter ,2784,5,Petrol, Manual,556.8,vijayawada,Mid-Range,919
+919,nexon sunroof,nexon ,2784,5,Petrol, Manual,556.8,warangal,Mid-Range,920
+920,venue sunroof,venue ,2784,5,Petrol, Manual,556.8,vizag,Mid-Range,921
+921,xuv 300 sunroof diesel,xuv ,2784,5,Diesel, Manual,556.8,vizag,Mid-Range,922
+922,ecosport sunroof diesel,ecosport ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,923
+923,breeza automatic diesel,breeza ,2808,5,Diesel, Automatic,561.6,vijayawada,Mid-Range,924
+924,altroz sunroof 2025 diesel,altroz ,2856,5,Diesel, Manual,571.2,vizag,Mid-Range,925
+925,nexon automatic 2025,nexon ,2880,5,Petrol, Automatic,576.0,vijayawada,Mid-Range,926
+926,nexon automatic,nexon ,2880,5,Petrol, Automatic,576.0,hyderabad,Mid-Range,927
+927,vitara automatic 2024,vitara ,2880,5,Petrol, Automatic,576.0,warangal,Mid-Range,928
+928,exter sunroof 2025,exter ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,929
+929,nexon sunroof 2025,nexon ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,930
+930,sonet sunroof 2025,sonet ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,931
+931,exter sunroof 2024,exter ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,932
+932,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,933
+933,nexon sunroof automatic 2024,nexon ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,934
+934,sonet sunroof 2024,sonet ,2976,5,Petrol, Manual,595.2,warangal,Mid-Range,935
+935,sonet sunroof imt 2024,sonet ,2976,5,Petrol, IMT,595.2,vizag,Mid-Range,936
+936,tata nexon sunroof,tata ,2976,5,Diesel, Manual,595.2,hyderabad,Mid-Range,937
+937,venue sunroof 2024,venue ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,938
+938,ertiga cng,ertiga ,2976,7,CNG, Manual,425.14285714285717,warangal,Mid-Range,939
+939,exter sunroof automatic,exter ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,940
+940,jimny compact 4x4 suv automatic,jimny ,2976,5,Petrol, Manual,595.2,hyderabad,Mid-Range,941
+941,maruthi xl6,maruthi ,2976,7,Petrol, Manual,425.14285714285717,vijayawada,Mid-Range,942
+942,nexon sunroof automatic,nexon ,2976,5,Petrol, Automatic,595.2,warangal,Mid-Range,943
+943,seltos sunroof imt,seltos ,2976,5,Petrol, IMT,595.2,vizag,Mid-Range,944
+944,sonet sunroof imt,sonet ,2976,5,Petrol, IMT,595.2,hyderabad,Mid-Range,945
+945,kia seltos,kia ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,946
+946,venue sunroof diesel,venue ,3024,5,Diesel, Manual,604.8,hyderabad,Mid-Range,947
+947,sonet sunroof diesel,sonet ,3024,5,Diesel, Manual,604.8,vijayawada,Mid-Range,948
+948,nexon sunroof diesel,nexon ,3024,5,Diesel, Manual,604.8,warangal,Mid-Range,949
+949,i20 sunroof automatic,i20 ,3072,5,Petrol, Automatic,614.4,hyderabad,Mid-Range,950
+950,sonet sunroof automatic diesel,sonet ,3072,5,Diesel, Automatic,614.4,vizag,Mid-Range,951
+951,nexon automatic diesel,nexon ,3072,5,Diesel, Automatic,614.4,vijayawada,Mid-Range,952
+952,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,953
+953,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,954
+954,exter sunroof automatic 2024,exter ,3168,5,Petrol, Automatic,633.6,vijayawada,Mid-Range,955
+955,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,956
+956,maruthi xl6 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,957
+957,ertiga automatic,ertiga ,3168,7,Petrol, Automatic,452.57142857142856,vizag,Mid-Range,958
+958,xl6 automatic,xl6 ,3168,7,Petrol, Automatic,452.57142857142856,hyderabad,Mid-Range,959
+959,toyota innova diesel,toyota ,3168,7,Diesel, Manual,452.57142857142856,vijayawada,Mid-Range,960
+960,toyota rumion 2024,toyota ,3192,7,Petrol, Manual,456.0,vizag,Mid-Range,961
+961,sonet sunroof 2025 diesel,sonet ,3216,5,Diesel, Manual,643.2,vizag,Mid-Range,962
+962,bolero neo diesel,bolero ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,963
+963,maruthi ertiga diesel,maruthi ,3216,7,Diesel, Manual,459.42857142857144,warangal,Mid-Range,964
+964,mahindra tuv 300 diesel,mahindra ,3216,8,Diesel, Manual,402.0,warangal,Mid-Range,965
+965,volkswagen taigun 2024,volkswagen ,3288,5,Petrol, Automatic,657.6,vizag,Mid-Range,966
+966,bolero neo automatic,bolero ,3360,7,Diesel, Manual,480.0,warangal,Mid-Range,967
+967,ertiga automatic 2024,ertiga ,3360,7,Petrol, Automatic,480.0,vijayawada,Mid-Range,968
+968,bolero neo 2025 diesel,bolero ,3408,7,Diesel, Manual,486.85714285714283,warangal,Mid-Range,969
+969,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,970
+970,maruthi ertiga cng 2025,maruthi ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,971
+971,bolero neo 2024 diesel,bolero ,3408,7,Diesel, Manual,486.85714285714283,vizag,Mid-Range,972
+972,ertiga cng 2024,ertiga ,3408,7,CNG, Manual,486.85714285714283,warangal,Mid-Range,973
+973,mahindra xuv 3xo sunroof automatic 2025,mahindra ,3432,5,Petrol, Automatic,686.4,vijayawada,Mid-Range,974
+974,mahindra xuv 3xo sunroof automatic 2024,mahindra ,3432,5,Petrol, Automatic,686.4,hyderabad,Mid-Range,975
+975,skoda slavia 2025,skoda ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,976
+976,tata nexon sunroof automatic ev 2024,tata ,3480,5,Electric, Automatic,696.0,vizag,Mid-Range,977
+977,kia carens,kia ,3480,8,Petrol, Manual,435.0,hyderabad,Mid-Range,978
+978,xuv 300 sunroof automatic diesel,xuv ,3480,5,Diesel, Automatic,696.0,vizag,Mid-Range,979
+979,mahindra thar,mahindra ,3480,5,Petrol, Automatic,696.0,hyderabad,Mid-Range,980
+980,seltos sunroof,seltos ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,981
+981,hyundai creta,hyundai ,3480,5,Petrol, Manual,696.0,hyderabad,Mid-Range,982
+982,hyundai creta 2025,hyundai ,3672,5,Petrol, Manual,734.4,vizag,Premium,983
+983,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,984
+984,kia carens 2025 diesel,kia ,3672,7,Diesel, Manual,524.5714285714286,warangal,Premium,985
+985,mahindra xuv 3xo sunroof automatic 2025 diesel,mahindra ,3672,5,Diesel, Automatic,734.4,vijayawada,Premium,986
+986,hyundai creta 2024,hyundai ,3672,5,Petrol, Manual,734.4,hyderabad,Premium,987
+987,kia carens 2024,kia ,3672,7,Petrol, Manual,524.5714285714286,warangal,Premium,988
+988,kia carens 2024 diesel,kia ,3672,7,Diesel, Manual,524.5714285714286,vizag,Premium,989
+989,thar automatic,thar ,3672,5,Petrol, Automatic,734.4,hyderabad,Premium,990
+990,mahindra bolero neo,mahindra ,3672,7,Diesel, Manual,524.5714285714286,vijayawada,Premium,991
+991,verna automatic,verna ,3672,5,Diesel, Automatic,734.4,hyderabad,Premium,992
+992,mahindra thar diesel,mahindra ,3720,4,Diesel, Manual,930.0,warangal,Premium,993
+993,kia carens diesel,kia ,3720,7,Diesel, Manual,531.4285714285714,vizag,Premium,994
+994,mahindra xuv 500,mahindra ,3720,7,Diesel, Manual,531.4285714285714,vijayawada,Premium,995
+995,mg hector diesel,mg ,3720,5,Diesel, Manual,744.0,hyderabad,Premium,996
+996,hyundai creta diesel,hyundai ,3720,5,Diesel, Manual,744.0,hyderabad,Premium,997
+997,mahindra xuv 500 diesel,mahindra ,3720,7,Diesel, Manual,531.4285714285714,vizag,Premium,998
+998,hyundai verna diesel,hyundai ,3720,5,Diesel, Manual,744.0,vizag,Premium,999
+999,syros sunroof 2024,syros ,3768,5,Petrol, Manual,753.6,vizag,Premium,1000
+1000,mahindra 3x0 sunroof 2025 diesel,mahindra ,3984,5,Diesel, Manual,796.8,warangal,Premium,1001
+1001,mahindra thar 2025 diesel,mahindra ,3984,5,Diesel, Manual,796.8,hyderabad,Premium,1002
+1002,mahindra thar 2024 diesel,mahindra ,3984,5,Diesel, Manual,796.8,hyderabad,Premium,1003
+1003,thar automatic 2024,thar ,3984,4,Petrol, Automatic,996.0,warangal,Premium,1004
+1004,astor sunroof,astor ,3984,5,Petrol, Manual,796.8,hyderabad,Premium,1005
+1005,hector sunroof,hector ,3984,5,Petrol, Manual,796.8,hyderabad,Premium,1006
+1006,seltos sunroof automatic,seltos ,3984,5,Petrol, Automatic,796.8,hyderabad,Premium,1007
+1007,skoda kushaq sunroof,skoda ,3984,5,Petrol, Manual,796.8,warangal,Premium,1008
+1008,kia seltos imt sunroof,kia ,3984,5,Petrol, IMT,796.8,warangal,Premium,1009
+1009,thar automatic diesel,thar ,3984,4,Diesel, Automatic,996.0,vizag,Premium,1010
+1010,creta sunroof 2025,creta ,4176,5,Petrol, Manual,835.2,warangal,Premium,1011
+1011,creta sunroof 2024,creta ,4176,5,Petrol, Manual,835.2,hyderabad,Premium,1012
+1012,thar automatic 2024 diesel,thar ,4176,7,Diesel, Automatic,596.5714285714286,vijayawada,Premium,1013
+1013,elevate sunroof automatic,elevate ,4176,5,Petrol, Automatic,835.2,warangal,Premium,1014
+1014,verna sunroof diesel,verna ,4224,5,Diesel, Manual,844.8,vijayawada,Premium,1015
+1015,kia carens imt 2024,kia ,4248,7,Petrol, IMT,606.8571428571429,vijayawada,Premium,1016
+1016,verna sunroof automatic,verna ,4488,5,Petrol, Automatic,897.6,vizag,Premium,1017
+1017,verna sunroof automatic diesel,verna ,4488,5,Diesel, Automatic,897.6,hyderabad,Premium,1018
+1018,toyota innova crysta diesel,toyota ,4488,7,Diesel, Manual,641.1428571428571,vizag,Premium,1019
+1019,carens sunroof 2025,carens ,4680,7,Petrol, Manual,668.5714285714286,hyderabad,Premium,1020
+1020,carens sunroof 2024,carens ,4680,7,Petrol, Manual,668.5714285714286,vizag,Premium,1021
+1021,verna sunroof automatic 2024,verna ,4680,5,Petrol, Automatic,936.0,warangal,Premium,1022
+1022,xuv 700 ax5 sunroof diesel,xuv ,4680,7,Diesel, Manual,668.5714285714286,vijayawada,Premium,1023
+1023,crysta automatic diesel,crysta ,4680,7,Diesel, Automatic,668.5714285714286,warangal,Premium,1024
+1024,xuv 500 automatic diesel,xuv ,4776,7,Diesel, Automatic,682.2857142857143,vizag,Premium,1025
+1025,xuv 700 ax7 sunroof diesel,xuv ,4992,7,Diesel, Manual,713.1428571428571,warangal,Premium,1026
+1026,alcazar sunroff diesel,alcazar ,4992,7,Diesel, Manual,713.1428571428571,warangal,Premium,1027
+1027,xuv 500 sunroof w 11 diesel,xuv ,4992,7,Diesel, Manual,713.1428571428571,hyderabad,Premium,1028
+1028,xuv 700 ax7 sunroof,xuv ,4992,7,Petrol, Manual,713.1428571428571,vizag,Premium,1029
+1029,mg zs ev automatic,mg ,4992,5,Electric, Automatic,998.4,hyderabad,Premium,1030
+1030,xuv 700 ax7 sunroof 2024,xuv ,5472,7,Petrol, Manual,781.7142857142857,vijayawada,Premium,1031
+1031,thar roxx sunroof automatic 2025 diesel,thar ,5976,5,Diesel, Automatic,1195.2,warangal,Premium,1032
+1032,thar roxx automatic 2024 diesel,thar ,5976,5,Diesel, Automatic,1195.2,warangal,Premium,1033
+1033,hector plus sunroof,hector ,6000,6,Diesel, Manual,1000.0,warangal,Premium,1034
+1034,xuv 700 ax7 sunroof 2025 diesel,xuv ,6192,8,Diesel, Manual,774.0,vizag,Premium,1035
+1035,xuv 700 ax7 sunroof 2024 diesel,xuv ,6192,7,Diesel, Manual,884.5714285714286,hyderabad,Premium,1036
+1036,thar rox sunroof automatic 2025 diesel,thar ,6360,5,Diesel, Automatic,1272.0,hyderabad,Premium,1037
+1037,safari sunroof automatic 2024 diesel,safari ,6384,7,Diesel, Automatic,912.0,vizag,Premium,1038
+1038,xuv 700 ax5 sunroof automatic 2024 diesel,xuv ,6384,7,Diesel, Automatic,912.0,hyderabad,Premium,1039
+1039,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,1040
+1040,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,1041
+1041,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,1042
+1042,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,1043
+1043,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,1044
+1044,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,1045
+1045,hyundai grand nios,hyundai ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1046
+1046,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1047
+1047,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,1048
+1048,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,1049
+1049,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,1050
+1050,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1051
+1051,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1052
+1052,tata punch,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1053
+1053,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1054
+1054,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1055
+1055,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1056
+1056,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1057
+1057,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1058
+1058,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,1059
+1059,toyota glanza 2025,toyota ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1060
+1060,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,1061
+1061,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1062
+1062,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1063
+1063,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,1064
+1064,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1065
+1065,urban cruiser,urban ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1066
+1066,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,1067
+1067,punch sunroof 2025,punch ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,1068
+1068,urban cruiser 2025,urban ,2664,5,CNG, Manual,532.8,hyderabad,Mid-Range,1069
+1069,kia sonet diesel,kia ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,1070
+1070,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,1071
+1071,hyundai verna,hyundai ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,1072
+1072,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,1073
+1073,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,1074
+1074,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,1075
+1075,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,1076
+1076,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,1077
+1077,mahindra thar roxx sunroof,mahindra ,5496,5,Diesel, Manual,1099.2,hyderabad,Premium,1078
+1078,xuv 700 ax7 sunroof automatic,xuv ,6192,7,Diesel, Automatic,884.5714285714286,hyderabad,Premium,1079
+1079,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,1080
+1080,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,1081
+1081,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,1082
+1082,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,1083
+1083,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,1084
+1084,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,1085
+1085,hyundai grand nios,hyundai ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1086
+1086,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1087
+1087,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,1088
+1088,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,1089
+1089,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,1090
+1090,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1091
+1091,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1092
+1092,tata punch,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1093
+1093,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1094
+1094,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1095
+1095,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1096
+1096,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1097
+1097,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1098
+1098,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,1099
+1099,toyota glanza 2025,toyota ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1100
+1100,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,1101
+1101,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1102
+1102,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1103
+1103,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,1104
+1104,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1105
+1105,urban cruiser,urban ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1106
+1106,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,1107
+1107,punch sunroof 2025,punch ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,1108
+1108,urban cruiser 2025,urban ,2664,5,CNG, Manual,532.8,hyderabad,Mid-Range,1109
+1109,kia sonet diesel,kia ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,1110
+1110,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,1111
+1111,hyundai verna,hyundai ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,1112
+1112,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,1113
+1113,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,1114
+1114,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,1115
+1115,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,1116
+1116,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,1117
+1117,mahindra thar roxx sunroof,mahindra ,5496,5,Diesel, Manual,1099.2,hyderabad,Premium,1118
+1118,xuv 700 ax7 sunroof automatic,xuv ,6192,7,Diesel, Automatic,884.5714285714286,hyderabad,Premium,1119
+1119,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,1120
+1120,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,1121
+1121,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,1122
+1122,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,1123
+1123,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,1124
+1124,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,1125
+1125,hyundai grand nios,hyundai ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1126
+1126,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1127
+1127,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,1128
+1128,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,1129
+1129,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,1130
+1130,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1131
+1131,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1132
+1132,tata punch,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1133
+1133,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1134
+1134,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1135
+1135,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1136
+1136,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1137
+1137,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1138
+1138,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,1139
+1139,toyota glanza 2025,toyota ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1140
+1140,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,1141
+1141,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1142
+1142,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1143
+1143,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,1144
+1144,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1145
+1145,urban cruiser,urban ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1146
+1146,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,1147
+1147,punch sunroof 2025,punch ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,1148
+1148,urban cruiser 2025,urban ,2664,5,CNG, Manual,532.8,hyderabad,Mid-Range,1149
+1149,kia sonet diesel,kia ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,1150
+1150,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,1151
+1151,hyundai verna,hyundai ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,1152
+1152,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,1153
+1153,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,1154
+1154,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,1155
+1155,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,1156
+1156,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,1157
+1157,mahindra thar roxx sunroof,mahindra ,5496,5,Diesel, Manual,1099.2,hyderabad,Premium,1158
+1158,xuv 700 ax7 sunroof automatic,xuv ,6192,7,Diesel, Automatic,884.5714285714286,hyderabad,Premium,1159
+1159,maruthi celerio,maruthi ,1584,5,Petrol, Manual,316.8,vizag,Budget,1160
+1160,maruthi alto,maruthi ,1584,5,Petrol, Manual,316.8,hyderabad,Budget,1161
+1161,s presso automatic,s ,1776,5,Petrol, Manual,355.2,vijayawada,Budget,1162
+1162,maruthi dzire,maruthi ,1776,5,Petrol, Manual,355.2,warangal,Budget,1163
+1163,maruthi swift,maruthi ,1776,5,Petrol, Manual,355.2,hyderabad,Budget,1164
+1164,maruthi baleno,maruthi ,1848,5,Petrol, Manual,369.6,vijayawada,Budget,1165
+1165,hyundai grand nios,hyundai ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1166
+1166,citroen c3,citroen ,1992,5,Petrol, Manual,398.4,vijayawada,Budget,1167
+1167,renault kiger,renault ,1992,5,Petrol, Manual,398.4,vizag,Budget,1168
+1168,maruthi igins,maruthi ,1992,5,Petrol, Manual,398.4,warangal,Budget,1169
+1169,hyundai grand i10,hyundai ,1992,5,Petrol, Manual,398.4,vizag,Budget,1170
+1170,maruthi swift 2025,maruthi ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1171
+1171,maruthi swift 2024,maruthi ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1172
+1172,tata punch,tata ,2184,5,Petrol, Manual,436.8,vizag,Mid-Range,1173
+1173,tata punch 2024,tata ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1174
+1174,grand nios,grand ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1175
+1175,nissan magnite,nissan ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1176
+1176,honda amaze,honda ,2184,5,Petrol, Manual,436.8,warangal,Mid-Range,1177
+1177,hyundai aura,hyundai ,2184,5,Petrol, Manual,436.8,hyderabad,Mid-Range,1178
+1178,maruthi dzire diesel,maruthi ,2280,5,Diesel, Manual,456.0,vizag,Mid-Range,1179
+1179,toyota glanza 2025,toyota ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1180
+1180,swift automatic 2024,swift ,2376,5,Petrol, Automatic,475.2,vijayawada,Mid-Range,1181
+1181,hyundai i20,hyundai ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1182
+1182,maruthi brezza,maruthi ,2376,5,Petrol, Manual,475.2,warangal,Mid-Range,1183
+1183,maruthi ertiga,maruthi ,2496,7,Petrol, Manual,356.57142857142856,vijayawada,Mid-Range,1184
+1184,hyundai venue,hyundai ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1185
+1185,urban cruiser,urban ,2496,5,Petrol, Manual,499.2,vijayawada,Mid-Range,1186
+1186,maruthi fronx 2025,maruthi ,2568,5,Petrol, Manual,513.6,hyderabad,Mid-Range,1187
+1187,punch sunroof 2025,punch ,2568,5,Petrol, Manual,513.6,warangal,Mid-Range,1188
+1188,urban cruiser 2025,urban ,2664,5,CNG, Manual,532.8,hyderabad,Mid-Range,1189
+1189,kia sonet diesel,kia ,2784,5,Diesel, Manual,556.8,warangal,Mid-Range,1190
+1190,nexon sunroof 2024,nexon ,2976,5,Petrol, Manual,595.2,vijayawada,Mid-Range,1191
+1191,hyundai verna,hyundai ,2976,5,Petrol, Manual,595.2,vizag,Mid-Range,1192
+1192,maruthi ertiga 2025,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vijayawada,Mid-Range,1193
+1193,mahindra xuv 3xo sunroof 2025,mahindra ,3168,5,Petrol, Manual,633.6,hyderabad,Mid-Range,1194
+1194,maruthi ertiga 2024,maruthi ,3168,7,Petrol, Manual,452.57142857142856,vizag,Mid-Range,1195
+1195,ertiga cng 2025,ertiga ,3408,7,CNG, Manual,486.85714285714283,vizag,Mid-Range,1196
+1196,kia carens 2025,kia ,3672,7,Petrol, Manual,524.5714285714286,hyderabad,Premium,1197
+1197,mahindra thar roxx sunroof,mahindra ,5496,5,Diesel, Manual,1099.2,hyderabad,Premium,1198
+1198,xuv 700 ax7 sunroof automatic,xuv ,6192,7,Diesel, Automatic,884.5714285714286,hyderabad,Premium,1199
